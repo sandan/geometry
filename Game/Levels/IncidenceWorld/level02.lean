@@ -12,12 +12,12 @@ variable {Ω : Type} [IncidencePlane Ω] --hide
 
 Introduction
 "
-Congratulations, you're about to finish the second world of The Euclid Game!
+Congratulations, you're about to finish the second world of the Hilbert Geometry Game!
 Here comes the `by_contra` tactic, the Lean way of doing a **proof by contradiction**. It changes the goal from
 `⊢ P` to `⊢ false` and adds a new hypothesis `h : ¬ P` to the local context.
 
-Let's prove that two distinct lines have **at most** one point in common. Delete the `sorry` to see the
-goal `⊢ A = B`. Now look at the hypotheses in your context and try to sketch the situation on paper using all of them.
+Let's prove that two distinct lines have **at most** one point in common. The goal is `⊢ A = B`.
+Now look at the hypotheses in your context and try to sketch the situation on paper using all of them.
 Once you have it, notice that `A` and `B` must be equal, otherwise the lines `r` and `s` would be forced to be the
 same, against `hrs: r ≠ s`. Which theorem could help? Spot on: `equal_lines_of_contain_two_points`.
 But careful, it talks about `A ≠ B` and concludes `r = s`, while here we have `A = B` as goal and `r ≠ s` as hypothesis.
